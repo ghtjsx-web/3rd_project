@@ -15,7 +15,7 @@
 |---|---|---|---|
 | `title_or_caption` | `caption` | `str` | 도표/차트의 제목 또는 캡션 (기본값: `""`) |
 | `structured_data` | `table_data` | `Optional[TableData]` | 복원된 표 구조 데이터 (`TableData` 스키마) |
-| `entities` | (제거 / BaseDocument) | - | 메타데이터 정규화에 통합 |
+| `entities` | `entities` (그대로) | `List[str]` | 제거되지 않음. `Element`에 남아 있고 검색 기업 필터가 씀(11-30 정정, 팀원2 지적) |
 | `extra_metadata` | (제거 / 상속 필드) | - | `doc_title`, `doc_type`, `source_org`, `authors`, `publish_date` 등 상속 필드로 직접 평탄화 |
 
 ---
@@ -76,3 +76,7 @@
 
 ## 9. 검색 결과 순서 (11-20, 기업명+지표 검색 재정렬)
 - GET /api/search, GET /api/elements: 응답 키는 그대로이고 순서만 바뀝니다. 검색어에 기업(엔티티 사전 COMPANY)이 잡히면 후보 50개 안에서 표의 행·열 이름에 검색어의 지표·연도가 있는 표를 앞으로 올립니다 (figindex/backend/app/search_rerank.py).
+
+## 10. 배포판 업로드 차단 (11-30, Onpod)
+- 환경변수 `UPLOAD_ENABLED=false`이면 `POST /api/batches`, `POST /api/documents/{doc_id}/retry`가 **503**과 안내 문구(`detail`)를 반환합니다. 응답 키는 그대로입니다.
+- 기본값은 `true`입니다(로컬 개발은 바뀌지 않음). `backend/Dockerfile.onpod`만 `false`로 둡니다. 배포판에는 worker가 없어 업로드해도 처리되지 않기 때문입니다.

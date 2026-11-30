@@ -55,7 +55,7 @@ copy .env.example .env
   ```
 - **Onpod 배포**:
   - `figindex/frontend/Dockerfile`은 `ARG NEXT_PUBLIC_API_URL="https://figindex-api.onpod.ai"` 기본값을 유지하므로 기존 Onpod 배포 방식 그대로 빌드됩니다(필요 시 `--build-arg NEXT_PUBLIC_API_URL=https://figindex-api.onpod.ai` 명시).
-  - `figindex/backend/Dockerfile`은 단독 이미지 배포용 `QDRANT_MODE=local` 설정으로 빌드됩니다.
+  - 백엔드는 **`figindex/backend/Dockerfile.onpod`**로 빌드합니다(조회 전용, Qdrant local 내장, 업로드 끔). 순서는 `docs/deploy_onpod.md`. `figindex/backend/Dockerfile`은 로컬 개발용입니다.
 > ※ `pipeline` 컨테이너는 필요 시에만 구동되도록 분리(`profiles: ["index"]`)되어 있어, 평소에는 리소스를 차지하지 않고 웹 서비스 3개만 가볍게 실행됩니다.
 
 ---

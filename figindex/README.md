@@ -55,7 +55,7 @@ PDF 문서(리포트, 논문, 보고서 등)에서 줄글은 건너뛰고, 핵�
 
 5. **Onpod 배포**:
    - `frontend/Dockerfile`의 `ARG NEXT_PUBLIC_API_URL="https://figindex-api.onpod.ai"` 기본값을 유지하므로 Onpod에서 기존 방식 그대로 빌드·배포하면 됩니다(또는 명시적으로 `--build-arg NEXT_PUBLIC_API_URL=https://figindex-api.onpod.ai` 전달).
-   - `backend/Dockerfile`은 단독 이미지 배포 시 `QDRANT_MODE=local`과 `/data` 내장 데이터를 사용합니다.
+   - 백엔드는 **`backend/Dockerfile.onpod`**로 빌드합니다(조회 전용, Qdrant local 내장, 업로드 끔). 데이터 준비·빌드 순서는 `docs/deploy_onpod.md`. `backend/Dockerfile`은 로컬 개발용입니다.
 
 ---
 

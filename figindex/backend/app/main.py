@@ -100,6 +100,18 @@ CACHE_DIR = os.getenv("CACHE_DIR", os.path.join(DATA_DIR, "cache"))
 
 UPLOAD_DB_PATH = os.path.join(DATA_DIR, "metadata.sqlite3")
 
+# Onpod 배포판은 worker 없이 백엔드만 뜨므로 업로드를 받으면 처리되지 않고 쌓이기만 한다.
+# UPLOAD_ENABLED=false(Dockerfile.onpod 기본값)이면 업로드·재처리 API를 막는다. 로컬 개발은 기본 true.
+UPLOAD_ENABLED = os.getenv("UPLOAD_ENABLED", "true").strip().lower() not in ("0", "false", "no", "off")
+
+
+def ensure_upload_enabled() -> None:
+    if not UPLOAD_ENABLED:
+        raise HTTPException(
+            status_code=503,
+            detail="이 배포판은 조회 전용이라 PDF 업로드를 받지 않습니다. 업로드는 로컬 실행 환경에서 시연합니다.",
+        )
+
 
 @app.post(
     "/api/batches",
@@ -123,7 +135,10 @@ UPLOAD_DB_PATH = os.path.join(DATA_DIR, "metadata.sqlite3")
         }
     },
 )
-async def create_batch(files: List[UploadFile] = File(..., description="한 번에 등록할 PDF 파일 목록")):
+async def create_batch(
+    files: List[UploadFile] = File(..., description="한 번에 등록할 PDF 파일 목록"),
+    _upload: None = Depends(ensure_upload_enabled),
+):
     if not files:
         raise HTTPException(status_code=400, detail="PDF 파일을 하나 이상 선택해 주세요.")
 
@@ -202,7 +217,7 @@ def get_batch_status(batch_id: str):
     description="FAILED인 문서를 UPLOADED로 되돌려 작업자가 다시 처리하게 합니다. "
                 "FAILED가 아니거나 같은 내용의 문서가 이미 처리 중·완료면 409를 반환합니다.",
 )
-def retry_failed_document(doc_id: str):
+def retry_failed_document(doc_id: str, _upload: None = Depends(ensure_upload_enabled)):
     try:
         document = retry_document(UPLOAD_DB_PATH, doc_id)
     except RetryNotAllowed as e:
@@ -1110,6 +1125,31 @@ def get_compare_endpoint(
         metric=metric,
         qdrant_url=QDRANT_URL,
         collection_name=QDRANT_COLLECTION,
+        elements_fetcher=_fetch_compare_elements_local if QDRANT_MODE == "local" else None,
     )
     return res
+
+
+def _fetch_compare_elements_local(doc_names: List[str]) -> Dict[str, List[Dict[str, Any]]]:
+    """로컬 모드(Onpod)용: compare 서비스가 HTTP 대신 백엔드의 QdrantClient로 문서별 payload를 가져오게 한다."""
+    results_by_doc: Dict[str, List[Dict[str, Any]]] = {d: [] for d in doc_names}
+    if not doc_names:
+        return results_by_doc
+    doc_filter = qmodels.Filter(must=[qmodels.FieldCondition(key="doc_name", match=qmodels.MatchAny(any=list(doc_names)))])
+    client = get_qdrant_client()
+    offset = None
+    with qdrant_call_guard():
+        while True:
+            points, offset = client.scroll(
+                collection_name=QDRANT_COLLECTION, scroll_filter=doc_filter, limit=500,
+                offset=offset, with_payload=True, with_vectors=False,
+            )
+            for point in points:
+                payload = point.payload or {}
+                doc_name = payload.get("doc_name")
+                if doc_name in results_by_doc:
+                    results_by_doc[doc_name].append(payload)
+            if offset is None or not points:
+                break
+    return results_by_doc
 

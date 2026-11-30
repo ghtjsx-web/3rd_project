@@ -1,0 +1,51 @@
+# FigIndex 백엔드 — Onpod 배포용 단독 이미지 (조회 전용)
+#
+# 로컬 개발용 backend/Dockerfile과 따로 둔다(개발 compose는 그 파일을 그대로 쓴다).
+# Qdrant 서버 없이 QDRANT_MODE=local로 뜨고, 데이터는 이미지 안 /data에 넣는다.
+# worker가 없으므로 업로드는 막는다(UPLOAD_ENABLED=false). 검색·상세·비교·검수 화면용.
+#
+# 빌드 전에 (저장소 최상위에서) Qdrant 서버 데이터를 로컬 폴더로 복사:
+#   python scripts/server_to_local.py
+# 빌드 (figindex 폴더에서, 버전은 위 스크립트가 알려 준 값):
+#   docker build -f backend/Dockerfile.onpod --build-arg QDRANT_CLIENT_VERSION=<버전> -t figindex-backend-onpod .
+# 같은 폴더의 Dockerfile.onpod.dockerignore가 이 빌드에만 적용된다(BuildKit).
+# 자세한 순서: docs/deploy_onpod.md
+
+FROM python:3.11-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONPATH=/app \
+    PORT=8000 \
+    QDRANT_MODE=local \
+    QDRANT_COLLECTION=figindex_elements_v2 \
+    DATA_DIR=/data \
+    CROPS_DIR=/data/crops \
+    PDFS_DIR=/data/pdfs \
+    QDRANT_LOCAL_PATH=/data/qdrant_local \
+    CACHE_DIR=/data/cache \
+    ENTITY_DICTIONARY_PATH=/data/entity_dictionary.csv \
+    UPLOAD_ENABLED=false
+
+WORKDIR /app
+
+# 1. 의존성. 로컬 Qdrant 폴더는 만든 qdrant-client와 같은 버전으로 읽는 것이 안전해서 버전을 맞춘다.
+ARG QDRANT_CLIENT_VERSION=""
+COPY backend/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt \
+    && if [ -n "$QDRANT_CLIENT_VERSION" ]; then pip install --no-cache-dir "qdrant-client==$QDRANT_CLIENT_VERSION"; fi
+
+# 2. 데이터 (server_to_local.py 결과 + 크롭·원문 PDF + 사전·비교 그룹)
+COPY data/onpod/qdrant_local /data/qdrant_local
+COPY data/crops /data/crops
+COPY data/pdfs /data/pdfs
+COPY data/entity_dictionary.csv data/compare_pairs.json /data/
+RUN rm -f /data/qdrant_local/.lock && mkdir -p /data/cache
+
+# 3. 코드 (compare는 비교 화면에 필요)
+COPY shared/ /app/shared/
+COPY compare/ /app/compare/
+COPY backend/app/ /app/app/
+
+EXPOSE 8000
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
