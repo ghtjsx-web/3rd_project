@@ -1,43 +1,16 @@
 {
   "doc_name": "보고서20251224바이오경제합성생물학의연구혁신현_한국과학기술기획평가원.pdf",
   "page_number": 5,
-  "reviewed": false,
-  "memo": "그림이미지",
+  "reviewed": true,
+  "memo": "",
   "elements": [
     {
-      "element_type": "CHART",
+      "element_type": "DIAGRAM",
       "bbox": [
         0.1279,
         0.4738,
         0.8648,
         0.8046
-      ]
-    },
-    {
-      "element_type": "CHART",
-      "bbox": [
-        0.1335,
-        0.477,
-        0.4869,
-        0.6326
-      ]
-    },
-    {
-      "element_type": "CHART",
-      "bbox": [
-        0.5108,
-        0.4771,
-        0.8572,
-        0.6333
-      ]
-    },
-    {
-      "element_type": "CHART",
-      "bbox": [
-        0.5081,
-        0.6432,
-        0.8703,
-        0.7904
       ]
     }
   ]
