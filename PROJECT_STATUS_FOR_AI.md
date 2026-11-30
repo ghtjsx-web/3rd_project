@@ -6,12 +6,12 @@
 
 ## 0. 지금 상황 (Current Status)
 
-1. **현재 단계**: 11-24 마감. **팀장은 11-25(수)부터 부재**. `main`은 PR #54(`276a47a`, YOLO 크롭 연결 + 겹치는 박스 합치기)까지. `ryu`에 `PIPELINE_VERSION` 0.2.0 PR 대기. 팀원3 탐지 정답셋 PR #50은 `reviewed: false` 4쪽 수정 대기(팀원3 목요일 복귀)
-2. **방금 한 일과 결과 (11-24)**: ① PR #49·#51·#52 병합 ② 표 재측정(팀장 PC): `cell_accuracy` **749/790 = 0.948**(목표 0.95, 남은 41칸은 대체 모델 이름 오독 T16·T18·T30), `gt_table_coverage` 30/30, `table_valid_rate` 0.992 ③ 탐지 정답셋 추가 기준 공지(요소 없는 쪽 `[]`, 패널 여러 개는 캡션 단위 1개, 사진 노이즈, 상자·화살표 개념도는 DIAGRAM, 본문·각주 줄 제외) ④ 팀원4 잘림 13건: YOLO 해결 12 + 부분 1. LG화학 상상인 p.2 행 이름 누락은 크롭에서 표 왼쪽이 잘린 것 ⑤ `eval_crops.py`(팀원4 PC, 26쪽·61요소, 준비 실행 후): 지금 방식 `crop_recall` **0.361** 10쪽 9.0초, YOLO **0.951** 10쪽 **14.7초** ⑥ **YOLO 연결**(PR #53): `cropper.detect_page_candidates()` + `CROP_METHOD`(기본 `yolo`, 실패 시 규칙 방식), `orchestrator`가 YOLO `detection_score`를 그대로 씀 ⑦ **팀장 PC 시험 업로드**(DB손해보험 리포트, `figindex_test_upload`): worker `크롭 yolo` 확인, 1쪽 표 5·차트 1 크롭, 확신도 69.0~99.5%로 퍼짐(예전 0.984·0.9733 몰림 해소), 낮은 3개 PENDING_REVIEW. **같은 표가 두 번 크롭됨** → `detection_gt.merge_duplicate_mains`(70% 이상 겹치면 하나로 합침) 추가, 테스트 1건(pipeline 253 통과)
-3. **크롭 방식 결정 (팀장, 11-24)**: **YOLO 확정**(결정 30 세 기준 모두 통과). 기존 925개는 재색인 안 함(새 업로드부터 YOLO). 알려진 약점: YOLO가 사진(저자 사진·시편 사진)을 figure로 잡아 CHART 후보로 넘김, 모식도 유형은 Vision LLM이 정함 — `crop_recall`은 쓸데없는 박스를 세지 않아 점수에 안 나타남
-4. **다음 할 일 (팀원)**: ① 팀원4: 시험 컬렉션(worker 기본 `figindex_test_upload`)에 PDF 1건 올려 크롭 그림 확인, 사진 카드·유형 보고 ② 팀원3(목요일): PR #50 4쪽 수정 → 병합 → 50쪽으로 `eval_crops.py` 최종 숫자 ③ 발표 자료: PPT 숫자(`cell_accuracy` 0.948, `crop_recall` 0.36 → 0.95, 목표주가 매칭 15 → 11), 시연 영상, 느낀 점 ④ (선택) 팀원2·3 검색어 판정
-5. **막힌 것**: 팀장 부재 중 PR 병합 권한·대리 미정. `PIPELINE_VERSION`은 팀장 요청으로 0.2.0(결정 32). `scripts/add_missing_elements.py`처럼 기존 박스와 겹침으로 '빠진 요소'를 찾는 도구는 규칙 방식 박스 기준이라, YOLO로 돌리면 같은 요소를 새것으로 볼 수 있음 → 기존 데이터에 쓸 때는 `CROP_METHOD=rule`
-6. **팀장 결정 대기**: ① `main.py`의 비교 응답 모델 3개와 `MetricType`을 `schemas.py`로 옮길지 ② 대체 모델 47개 재추출 여부(Claude 권장: 안 함, 발표에서 설명) ③ `evaluator.py`의 `self_consistency` 미실행 시 1.0 처리(AGENTS 5절 '적용 안 한 신호는 None'과 다름, 고치면 `PIPELINE_VERSION` 올림 대상, 발표 후 권장)
+1. **현재 단계**: 11-30(월) 팀장 복귀. 기능·측정은 발표 가능 수준. 팀원은 발표 자료(PPT·느낀 점·시연 영상)로 전환, 새 코드 PR 없음. 팀장(Claude)은 Onpod 재배포 준비. `main`은 PR #56(`9279455`)까지
+2. **방금 한 일 (11-30)**: ① **PR #56 병합**(팀원2): 채점용 20번(KDI) 정답 3 → 25개(925건 새 카드 22개, 두 명 판정·원문 합의). 925건 SHIFT 5 `precision_at_5` **0.922 → 0.955**(정답셋 보완 효과, 검색 코드 변화 없음). `RERANK_SHIFT` 5 유지(925건 새 10개 SHIFT 0/2/3/5/10 = 33/33/34/35/35) ② **Onpod 배포 준비**(`ryu`): `backend/Dockerfile.onpod`(local Qdrant 내장, compare·엔티티 사전·`compare_pairs.json` 포함, `bge-m3` 없음, `UPLOAD_ENABLED=false`), `scripts/server_to_local.py`(서버 v2 → 로컬 폴더, 개수·승인 수·하이브리드 검색 확인), 로컬 모드에서 `/api/compare/company`가 HTTP로 서버를 찾던 문제 수정(`compare/service.py` `elements_fetcher`), 업로드·재처리 API는 `UPLOAD_ENABLED=false`면 503. 순서는 `docs/deploy_onpod.md` ③ `api_changes.md` `entities` "제거" 줄 정정(실제로 남아 있음)
+3. **분야별 표 숫자 (Claude 계산, 팀장 PC `eval_tables.py --out` JSON으로 확인 전)**: 리포트 T01~10 449/449 = 1.000, 공공 T11~20 159/188 = 0.846, 논문 T21~30 141/153 = 0.922 (합 749/790 = 0.948)
+4. **다음 할 일**: ① 팀장 PC `git pull` → worker 재시작 → 시연 영상(팀원2) ② `eval_tables.py --out` JSON → 팀원2 ③ 발표 자료: 검색 숫자는 "재정렬 90.0 → 94.5%"와 "데이터 확대 후 정답셋 보완 95.5%" 두 단계로, 크롭 0.95는 26쪽 기준(PR #50 병합 시 50쪽 숫자로) ④ Onpod: `server_to_local.py` → 이미지 빌드 → 배포 → 화면 확인
+5. **막힌 것**: PR #50(팀원3 탐지 정답셋 4쪽 `reviewed: false`) 미정리 → 50쪽 `crop_recall` 없음. 기존 925개는 예전 크롭이라 KDI 논문 카드 13개가 차트 없이 보임(시연 검색어에서 20번 피함)
+6. **팀장 결정 대기**: ① 발표 자료 두 벌(팀원2 슬라이드 22장 / 결과보고서 PPT) 정리 ② `main.py`의 비교 응답 모델 3개와 `MetricType`을 `schemas.py`로 옮길지 ③ 대체 모델 47개 재추출 여부(Claude 권장: 안 함) ④ `evaluator.py`의 `self_consistency` 미실행 시 1.0 처리(발표 후 권장)
 
 ---
 
@@ -41,6 +41,7 @@
 수동 기록 (11-22~23, 위 자동 표는 11-23 10:22 팀장 PC 측정)
 - v2 **925건**: 11-22에 빠진 요소 307개 추가(`add_missing_elements.py` 260 + 재자원화 p.106용 47, `promote --new-only`, 중복 의심 0). 승인 895, 검수대기 13, 반려 17. 백업: 팀장 PC `C:\workAi\figindex_work\qdrant_backup_20261122`
   - 47개는 Gemini 503으로 대체 모델 `gemini-3.5-flash-lite`가 분석. 재자원화 p.169~178 설문지 10개가 표로 승인됨, p.180 그림이 TABLE·DIAGRAM 두 번, p.181 그림이 TABLE
+- 검색 (11-30, 925건, PR #56 정답셋 보완 후, 팀원2 측정): `precision_at_5` **0.955**, `search_latency_sec` 0.204 (SHIFT 5)
 - 검색 (11-22, 925건, `eval_search.py`): `precision_at_5` **0.922**, `search_latency_sec` 0.285. 20번(KDI 실효지급준비율) 1/5·17번(한국은행 수출물가) 1/5는 새 카드가 정답 목록에 없어서일 수 있음 → 두 명 재판정
 - 데이터 zip: **`figindex_data_20261122.zip`** (약 1.07GB, 925건). 초안 그림·`compare_pairs.json`은 없음(11-23 확인)
 - 11-20 기록: 표 500개는 A안 벡터(색인 글자 = 기존 글자 + 표 열·행 이름 최대 40개). 11-22에 추가된 307개는 처음부터 A안 글자로 색인됨
@@ -66,11 +67,12 @@
 
 | 시각 | 작업 요청 | 바꾼 파일 | 실행 명령 | 결과 숫자 | 판정 |
 | :---: | :--- | :--- | :--- | :--- | :---: |
+| **11-30 10:30** | Onpod 재배포 준비 (Claude, 팀장 요청) | `figindex/backend/Dockerfile.onpod`(+`.dockerignore`), `scripts/server_to_local.py`, `scripts/test_server_to_local.py`(2건), `figindex/compare/service.py`(`elements_fetcher`), `figindex/backend/app/main.py`(`UPLOAD_ENABLED`, 로컬 모드 비교 조회), `docs/deploy_onpod.md`, `docs/migration/api_changes.md`(10절, `entities` 정정) | Docker 밖 pytest, 배포판과 같은 폴더 구조로 TestClient 시험 | backend 29·compare 4·스크립트 2 통과. 시험: `/health`(local) · 검색 · 상세 · 필터 · 비교 지표 · `/api/compare/company` 200, 업로드·재처리 503. 실제 925건 변환·빌드·배포는 팀장 PC | **확인 필요** (팀장 PC 빌드·배포) |
+| **11-30 09:35** | PR #56 병합 (팀원2 검색 정답셋 20번) | `figindex/data/gt/search/queries.json` | Claude가 출처대응표 2차 CSV와 대조 | 추가 22개 = 두 명 합의 O 22개와 일치. 925건 SHIFT 5 `precision_at_5` 0.922 → 0.955(팀원2 측정) | **PASS** |
 | **11-23 17:50** | 표 숫자 재측정 + 빠진 칸 원인 확인, 채점 이름 맞추기에 가운뎃점 통일 (Claude, 팀장 승인) | `scripts/eval_tables.py`(`norm_label`: ⋅ ・ ∙ → ·), `scripts/test_eval_tables.py`(+1건) | 팀장 PC `eval_tables.py`, Docker 밖 pytest | `gt_table_coverage` 30/30 = 1.000, `cell_accuracy` 741/790 = 0.938(빠진 49칸 모두 '칸 없음', '값 다름' 0). 원인: T24 가운뎃점 문자 차이(8칸, 이번 수정으로 맞음 → 예상 0.948), T30 '지준율'→'기준율'·T18 '발전량'→'발전력'·'링쾨빙'→'링퀴빙'·T16 행 이름 단위 분리(41칸, 원문 확인 결과 정답셋 맞음, AI 오류). 문제 표 4개 모두 대체 모델 `gemini-3.5-flash-lite` 추출분. pytest 12/12 | **확인 필요** (팀장 PC 재측정) |
 | **11-23 14:45** | T16 재연결 + T17 확인: 팀장이 상세 화면에서 `fig-6cdcce96e35f`(수소 p.33)가 정답 <표 3-1>과, `fig-aa836cb4581d`(고용동향 p.12)가 정답 표와 같은 표임을 확인 | `figindex/data/gt/table/links.csv`, 정답셋 작업 시트 '수치표_연결' 17행 | - | 같은 표 30/30. 행 이름 겹침 0.286은 표기 차이로 보임 → `eval_tables.py` 상세 CSV에서 T16 셀이 이름 불일치로 빠지는지 확인. | **확인 필요** (`eval_tables.py`) |
 | **11-23 13:10** | 팀장 PC에서 `check_table_quality.py` 실행 → 수치 정답셋 '요소 없음' 15행 재연결 (Claude, 팀장 승인) | `figindex/data/gt/table/links.csv`, 정답셋 작업 시트 '수치표_연결' F·H·I·J열(G열 링크 수식 유지, 이전 메모는 [이전 메모]로 남김) | `check_table_quality.py` | 행 이름 누락 의심 18개(캡션상 대부분 순위·번호·척도처럼 첫 열이 원래 숫자인 표, 진짜 의심은 TLB IBK p.1·LG화학 상상인 p.2 정도). 재연결 후보 16개 중 12개 점수 1.0, T17 0.915·T18 0.9·T21 0.917 → 15행 '같은 표'로 반영(29/30), T16(행 이름 겹침 0.286)은 '요소 없음' 유지 | **확인 필요** (T16·T17 사람 확인, `eval_tables.py`) |
-| **11-23 12:40** | 표 품질 점검 스크립트(읽기 전용): 행 이름 열 누락 의심 표 + 수치 정답셋 '요소 없음' 16행 재연결 후보 (Claude) | `scripts/check_table_quality.py`, `scripts/test_check_table_quality.py`(3건) | Docker 밖 pytest, 팀장 PC SK하이닉스 iM 응답(8개 표)으로 실행 | 3/3 통과, 수정 전 `fig-6086b1030698`을 누락 의심으로 잡음. 팀장 PC v2 전체 실행은 아직 | **확인 필요** |
-| **11-23 11:00** | 목표주가 매칭 전후 비교 + 화면 값 읽기 보완 (팀장 실행, Claude 분석) | `frontend/app/compare/TargetPriceView.tsx`("이름: 값" 한 칸 읽기, 단위는 행 이름 괄호 단위 아니면 "원") | `run_compare_matrix.py` 전(`d550f0d` 이전)·후, 응답으로 `findTargetPrice` 실행 | TARGET_PRICE 매칭 15 → 11. 빠진 4건(KT&G·삼양식품·코스맥스 한화, SK하이닉스 iM)은 모두 목표주가 값이 없던 표, 삼성전자 iM은 'Valuation Table'로 바뀌어 369,407원(캡션 36.9만원과 일치). 연간 29·분기 27 변화 없음. 화면 목표주가 값 9/15 → **11/11** | **PASS** |
+
 ---
 
 ## 3. 완료 이력 (Historical Summary)
@@ -104,6 +106,7 @@
 27. **비교 화면 목표주가 (11-22, 11-23 수정: 매칭 11/11 값 표시)**: `/compare` 지표 칩 맨 앞 '목표주가 (표 단위)' → `/api/compare/company?metric=TARGET_PRICE`. 리포트별 목표주가(근거 표의 목표주가·적정주가 행 또는 열의 첫 숫자, 상승여력·괴리율 줄 제외)와 근거 표·페이지, 차이, [원본 표 나란히 보기], 원문 PDF 뷰어. `compare_pairs.json` 그룹에 없는 종목은 안내 문구. 11-23: 목표주가 이름에 `주당가치`(적정주당가치) 추가, 단위는 행·열 이름의 괄호 단위 → 행·열별 단위 → 표 단위(여러 개면 그중 "원") 순, 근거 표에 목표주가 줄이 없으면 "표에 목표주가 없음 · 원문 확인". 코스맥스 한화투자증권은 캡션에 "목표주가"가 있어 골라졌지만 표에는 재무 항목만 있음(목표주가는 표 밖) 11-23 백엔드: 매칭 엔진이 캡션만 보고 고르던 것을, 표의 행·열 이름에 {목표주가, 적정주가, 적정가치, 주당가치, 적용, Target} 중 하나가 있어야 고르도록 함. 이 검사 함수는 11-17에 만들어졌으나 호출되지 않고 있었음. 백엔드는 `--reload-dir`에 compare가 없어 `docker compose restart backend` 필요 화면은 한 칸에 "적정주가: 36,000"처럼 이름과 값이 붙은 경우도 읽고(카카오 메리츠), 단위는 행·열 이름의 괄호 단위가 없으면 "원"(롯데쇼핑 LS가 "억원"으로 보이던 문제).
 28. **잘림 사례 페이지 비교 (11-23)**: `yolo_trial.py --pages-file /data/gt/crop_cut_cases.txt`(또는 `--page "파일명.pdf:쪽"`). 지정 페이지마다 `_old_crop.png`(지금 방식 후보)와 `_yolo_crop.png`(YOLO 표·그림 + 캡션·각주 병합)를 `padded_like_cropper`로 같은 여백을 붙여 그림 → 결정 30 ②(잘림 13건 중 9건 이상 해결)를 눈으로 판정. 잘림 13건은 정답셋에 넣지 않음(IoU 0.5 `crop_recall`로는 제목 한 줄 잘림이 안 잡힘).
 
+29. **Onpod 배포판 (11-30, 준비만)**: `backend/Dockerfile.onpod`는 Qdrant 서버 없이 `QDRANT_MODE=local`, 데이터는 이미지 안 `/data`(`scripts/server_to_local.py`가 만든 `data/onpod/qdrant_local` + 크롭·PDF·엔티티 사전·`compare_pairs.json`). worker가 없어 `UPLOAD_ENABLED=false`로 업로드·재처리 API 503. 로컬 모드에서는 `/api/compare/company`가 백엔드 QdrantClient로 조회(`compare/service.py` `elements_fetcher`), 서버 모드는 예전처럼 HTTP. 화면은 `frontend/Dockerfile` 기본값(`NEXT_PUBLIC_API_URL=https://figindex-api.onpod.ai`). 순서: `docs/deploy_onpod.md`. 로컬 개발용 `backend/Dockerfile`은 그대로
 ---
 
 ## 4. 팀장 결정 기록 (Decisions)
@@ -147,11 +150,11 @@
 
 | 문제 / 이슈 | 담당 | 상태 | 상세 내용 |
 | :--- | :---: | :---: | :--- |
-| **A+B 대 B만, `RERANK_SHIFT` 재평가** | 검색(팀원2) | 열림 | 튜닝용 검색어 10개 추가, 두 명 판정(결정 29). `RERANK_SHIFT = 5`는 A 전 데이터에서 고른 값 |
+| **A+B 대 B만, `RERANK_SHIFT` 재평가** | 검색(팀원2) | 해결(11-30) | 두 명 판정(1차 61개 갈림 0, 2차 27개 갈림 13 → 원문 합의). 618건 A+B 35 / B만 33, 925건 SHIFT 5 유지. 팀원2가 1차 전에 팀원3 판정 파일을 봤는지는 확인 중 |
 | **색인 한도로 뒤쪽 표 누락** | 파이프라인 | 해결(11-22) | v2에 307개 추가, 정답셋 16쪽 모두 카드 생김. 남은 일: 팀원3이 '요소 없음' 16행에 새 element_id 연결 → `eval_tables.py`로 `gt_table_coverage` 다시 측정. 아래는 11-22 이전 기록: | 수치 정답셋 30개 중 16개 카드 없음(13개 문서). 도구 준비됨: `add_missing_elements.py --from-gt`(완료 이력 25). A안은 PR #44로 main 반영 완료. 미리보기에서 정답 페이지가 '새 후보 없음'이면 규칙이 못 찾는 표(선 없는 표 등) → 크롭 개선 대상. 드론 논문은 미색인 문서라 이 도구 대상 아님(업로드 작업자나 `ingest_missing.py`) |
 | **재색인 뒤 데이터 zip 다시 배포** | 팀장 | 공지 대기 | `figindex_data_20261122.zip`(925건) 드라이브 업로드 완료, 팀 공지 아직 |
 | **탐지 정답셋 그림 배포** | 팀장 | 진행 중 | 그림은 git 제외·데이터 zip에도 없음. 팀원 PC에서 `--pick 50`을 다시 돌리면 같은 페이지를 "이미 있음"으로 건너뛰어 그림이 안 생김 → 팀장 PC 그림 50장을 `detection_images.zip`으로 드라이브에 |
-| **검색어 20·17번 정답 재판정** | 검색(팀원2)·정답셋(팀원3) | 열림 | 925건 뒤 1/5. 새 카드가 관련 있으면 정답 목록 추가(두 명 판정, 결정 29) |
+| **검색어 20·17번 정답 재판정** | 검색(팀원2)·정답셋(팀원3) | 해결(11-30, PR #56) | 20번 정답 3 → 25개(후보 22개 모두 O — 범위가 넓어 쉽게 1.0이 됨, 발표에서 설명), 17번 추가 없음. `precision_at_5` 0.955 |
 | **새 요소 품질** | 파이프라인 | 참고 | 대체 모델로 분석된 47개, 재자원화 설문지 10개(APPROVED), p.180·181 그림 오분류. 확신도 값이 0.859·0.984·0.9733에 몰림(발표 질문 대비) |
 | **탐지 정답셋 검수 0/50 (초안 50 완료)** | 크롭(팀원4)·정답셋(팀원3) | 열림 | 분담 팀원4 26쪽·팀원3 24쪽(`4_크롭.md` 4단계 표). 끝나면 `eval_crops.py` → 크롭 방식 결정 |
 | **`compare_pairs.json`이 git·데이터 zip에 없음** | 팀장 | 결정 대기 | 11-22 zip에도 없음(11-23 확인). | `figindex/data/`라 git 제외. 팀원 PC에서 `/api/compare/company`(목표주가 칩)가 빈 결과일 수 있음. zip에 넣거나 `data/gt`처럼 git에 올릴지 결정 |
@@ -176,6 +179,7 @@
 | **섞인 단위 문자열 (`unit: '십억원, %'`)** | 파이프라인 | 열림 | `unit_for`가 % 아닌 행에 '십억원, %'를 돌려줌. 비교 엔진 단위 환산 영향 확인 필요. 11-23: 목표주가 화면은 행 이름 괄호 단위로 우회, 비교 엔진 쪽은 그대로 |
 | **정답값 원문 대조** | 정답셋(팀원3) | 열림 | 원문 PDF로 표 2~3개 확인 |
 | **check_state 테스트 2건 실패** | 인프라 | 열림 | `test_check_state_a2.py`의 legacy_allowed_files 2건 (Docker 밖 실행 시) |
+| **Onpod 배포판 실제 배포** | 팀장 | 준비 완료(11-30) | `docs/deploy_onpod.md` 순서대로 팀장 PC에서 변환·빌드·배포. `ADMIN_PASSWORD`를 0000이 아닌 값으로. 배포판은 업로드 불가(조회 전용) |
 | **doc_latency_sec 목표** | 발표 | 정리됨 | ≤ 15초(10쪽)는 Gemini 무료 티어 분당 14회 한도로 불가. 발표에서는 모델(유료·다른 모델) 변경 시 해결되는 발전 방향으로 설명(11-22 팀장) |
 
 ---
@@ -227,10 +231,8 @@
 
 ## 8. 로드맵 (Roadmap)
 
-- **11/20(금)**: 완료 — PR #42·#43 병합, A안 적용(v2 표 500개), 새 데이터 zip, `ryu` → main.
-- **11/22(일)**: 완료 — 빠진 요소 307개 v2 추가(925), 검색 0.922, 데이터 zip 1122, 탐지 정답셋 초안 50쪽.
-- **11/23~24**: 팀원4 합류(PC 세팅, 잘림 13건 원인 분류, `yolo_trial.py` 비교 + `--pages-file`로 잘림 13건 확인). 정답셋 초안 검수 시작(팀원4 26·팀원3 24). 팀 공지(새 zip 교체). 팀원2·팀원3 검색어 판정(튜닝용 10개 + 20·17번 재판정). PR #45 병합 완료.
-- **11/25~26**: 팀원3 '요소 없음' 16행 재연결 → `eval_tables.py`(`gt_table_coverage`), 드론 논문 색인(업로드 작업자), 정답값 원문 대조, 정답셋 검수 마감 → `eval_crops.py`.
-- **11/27**: 기능 개발 마감, 크롭 방식 결정(결정 30), 업로드 작업자 서비스 v2로 전환.
-- **11/30~12/2**: 지표 측정·버그 수정, (YOLO로 결정되면) 크롭 연결.
-- **12/3**: 시연 리허설.
+- **11/20~24**: 완료 — A안·재정렬, 빠진 요소 307개(925), 수치 정답셋 30/30·`cell_accuracy` 0.948, 탐지 정답셋 46/50쪽, YOLO 크롭 확정·연결(`crop_recall` 0.951), `PIPELINE_VERSION` 0.2.0.
+- **11/25~29**: 팀장 부재. 팀원2 검색어 두 명 판정 완료(PR #56).
+- **11/30(월)**: 팀장 복귀, PR #56 병합, 팀원은 발표 자료로 전환, Onpod 배포 준비(`ryu`).
+- **12/1~3**: 시연 영상, 발표 자료 숫자 확정·느낀 점(수요일), Onpod 배포(가능하면), 리허설.
+- **12/4(금, 가정)**: 발표.

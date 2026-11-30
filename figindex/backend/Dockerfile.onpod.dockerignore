@@ -1,0 +1,15 @@
+# backend/Dockerfile.onpod 빌드에만 쓰는 제외 목록 (BuildKit이 Dockerfile 이름으로 찾는다)
+# 빌드 맥락은 figindex 폴더. 이미지에 필요 없는 큰 폴더를 빼서 빌드를 빠르게 한다.
+.env
+**/.env
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/node_modules
+frontend
+pipeline
+data/qdrant
+data/model_cache
+data/gt
+data/cache
+data/metadata.sqlite3

@@ -5,7 +5,7 @@ import json
 import os
 import urllib.parse
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional
 
 try:
     from shared.schemas import ElementType, TableData
@@ -103,9 +103,14 @@ def compare_company_metric(
     metric: MetricType,
     qdrant_url: Optional[str] = None,
     collection_name: Optional[str] = None,
+    elements_fetcher: Optional[Callable[[List[str]], Dict[str, List[Dict[str, Any]]]]] = None,
 ) -> Dict[str, Any]:
     """
     특정 기업과 지표에 대해 그룹 내 문서들의 도표를 비교하고 정렬된 행을 반환합니다.
+
+    elements_fetcher: doc_name 목록을 받아 {doc_name: [payload, ...]}를 돌려주는 함수.
+    Qdrant 로컬 모드(Onpod 배포판)는 HTTP 주소가 없어 백엔드가 자기 QdrantClient로 조회하는 함수를 넘긴다.
+    없으면 지금처럼 Qdrant 서버 HTTP로 조회한다.
     """
     pairs = load_compare_pairs()
     matched_group = None
@@ -124,11 +129,14 @@ def compare_company_metric(
 
     doc_names = [d["doc_name"] for d in docs_info if "doc_name" in d]
 
-    elements_by_doc = fetch_elements_for_documents(
-        doc_names=doc_names,
-        qdrant_url=qdrant_url,
-        collection_name=collection_name,
-    )
+    if elements_fetcher is not None:
+        elements_by_doc = elements_fetcher(doc_names)
+    else:
+        elements_by_doc = fetch_elements_for_documents(
+            doc_names=doc_names,
+            qdrant_url=qdrant_url,
+            collection_name=collection_name,
+        )
 
     doc_results: List[Dict[str, Any]] = []
 
