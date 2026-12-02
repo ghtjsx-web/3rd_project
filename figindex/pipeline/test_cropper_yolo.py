@@ -103,19 +103,24 @@ def test_crop_method_from_env_and_unknown_value(tmp_path, monkeypatch):
 
 
 def test_duplicate_boxes_for_same_table_are_merged(tmp_path):
-    """11-24 시험 업로드: 같은 표(Stock Indicator)가 두 번 크롭된 경우."""
+    """11-24 시험 업로드: 같은 표(Stock Indicator)가 두 번 크롭된 경우 → 하나로 합친다.
+
+    12-02: 큰 그림 안의 작은 박스는 합치지 않는다 (작은 표·패널이 사라져 crop_recall이 떨어졌음).
+    """
     img = Image.new("RGB", (1000, 1000), "white")
     rows = [
         ((100, 100, 500, 300), 5, 0.62),   # 같은 표, 점수 낮은 박스
-        ((105, 98, 505, 310), 5, 0.71),    # 같은 표, 점수 높은 박스
+        ((105, 98, 505, 310), 5, 0.71),    # 같은 표, 점수 높은 박스 (IoU 약 0.92)
         ((100, 500, 900, 810), 3, 0.90),   # 다른 그림
-        ((150, 550, 450, 750), 3, 0.40),   # 그림 안 패널 → 그림에 합침
+        ((150, 550, 450, 750), 5, 0.40),   # 그림 안의 작은 표 → 합치지 않고 따로 남김
     ]
     cands = _cropper(tmp_path, rows).detect_yolo_candidates(img)
 
-    assert len(cands) == 2
-    table, figure = cands
-    assert table["detection_score"] == pytest.approx(0.71)
+    assert len(cands) == 3
+    table = next(c for c in cands if c["detection_score"] == pytest.approx(0.71))
     assert table["bbox"] == pytest.approx((0.098, 0.1, 0.31, 0.505))
+    figure = next(c for c in cands if c["detection_score"] == pytest.approx(0.90))
     assert figure["hint_type"] == ElementType.CHART.value
     assert figure["bbox"] == pytest.approx((0.5, 0.1, 0.81, 0.9))
+    inner = next(c for c in cands if c["detection_score"] == pytest.approx(0.40))
+    assert inner["bbox"] == pytest.approx((0.55, 0.15, 0.75, 0.45))
