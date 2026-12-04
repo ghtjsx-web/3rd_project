@@ -6,12 +6,12 @@
 
 ## 0. 지금 상황 (Current Status)
 
-1. **현재 단계**: 11-30(월) 팀장 복귀. 기능·측정은 발표 가능 수준. 팀원은 발표 자료(PPT·느낀 점·시연 영상)로 전환, 새 코드 PR 없음. 팀장(Claude)은 Onpod 재배포 준비. `main`은 PR #56(`9279455`)까지
-2. **방금 한 일 (11-30)**: ① **PR #56 병합**(팀원2): 채점용 20번(KDI) 정답 3 → 25개(925건 새 카드 22개, 두 명 판정·원문 합의). 925건 SHIFT 5 `precision_at_5` **0.922 → 0.955**(정답셋 보완 효과, 검색 코드 변화 없음). `RERANK_SHIFT` 5 유지(925건 새 10개 SHIFT 0/2/3/5/10 = 33/33/34/35/35) ② **Onpod 배포 준비**(`ryu`): `backend/Dockerfile.onpod`(local Qdrant 내장, compare·엔티티 사전·`compare_pairs.json` 포함, `bge-m3` 없음, `UPLOAD_ENABLED=false`), `scripts/server_to_local.py`(서버 v2 → 로컬 폴더, 개수·승인 수·하이브리드 검색 확인), 로컬 모드에서 `/api/compare/company`가 HTTP로 서버를 찾던 문제 수정(`compare/service.py` `elements_fetcher`), 업로드·재처리 API는 `UPLOAD_ENABLED=false`면 503. 순서는 `docs/deploy_onpod.md` ③ `api_changes.md` `entities` "제거" 줄 정정(실제로 남아 있음)
-3. **분야별 표 숫자 (Claude 계산, 팀장 PC `eval_tables.py --out` JSON으로 확인 전)**: 리포트 T01~10 449/449 = 1.000, 공공 T11~20 159/188 = 0.846, 논문 T21~30 141/153 = 0.922 (합 749/790 = 0.948)
-4. **다음 할 일**: ① 팀장 PC `git pull` → worker 재시작 → 시연 영상(팀원2) ② `eval_tables.py --out` JSON → 팀원2 ③ 발표 자료: 검색 숫자는 "재정렬 90.0 → 94.5%"와 "데이터 확대 후 정답셋 보완 95.5%" 두 단계로, 크롭 0.95는 26쪽 기준(PR #50 병합 시 50쪽 숫자로) ④ Onpod: `server_to_local.py` → 이미지 빌드 → 배포 → 화면 확인
-5. **막힌 것**: PR #50(팀원3 탐지 정답셋 4쪽 `reviewed: false`) 미정리 → 50쪽 `crop_recall` 없음. 기존 925개는 예전 크롭이라 KDI 논문 카드 13개가 차트 없이 보임(시연 검색어에서 20번 피함)
-6. **팀장 결정 대기**: ① 발표 자료 두 벌(팀원2 슬라이드 22장 / 결과보고서 PPT) 정리 ② `main.py`의 비교 응답 모델 3개와 `MetricType`을 `schemas.py`로 옮길지 ③ 대체 모델 47개 재추출 여부(Claude 권장: 안 함) ④ `evaluator.py`의 `self_consistency` 미실행 시 1.0 처리(발표 후 권장)
+1. **현재 단계**: 발표 준비. 발표일 12/24, 제출일 12/10. `main`은 PR #58(`7de77c0`)까지. 팀원은 발표 자료(슬라이드·시연 영상)만, 새 코드 PR 없음
+2. **Onpod 배포 완료(12-03)**: 화면 https://figindex-frontend.onpod.ai, 백엔드 https://figindex-api.onpod.ai (`figindex_elements_v2` 925개, local 모드, 조회 전용). 백엔드는 Docker Hub 비공개 이미지 + `standard`(2GB) 앱, 프론트는 `onpod app update figindex-frontend --build .`. 환경변수 일부만 바꿀 때는 `onpod app env set`(`app update --env`는 전체 교체라 `OPENAI_API_KEY`가 지워짐)
+3. **방금 한 일 (12-04, `ryu`)**: 표 셀 옆 단위가 틀리게 보이던 문제를 화면에서 보정(`frontend/app/lib/tableUnits.ts`). 원인은 데이터 쪽 두 가지 — ① `pipeline/table_parse.py`가 행 안에 `%` 칸이 하나라도 있으면(변화율·YoY 열) 행 전체를 `unit_by_row` "%"로 적음 → 매출액 771(십억원)에 "%" ② AI가 `unit`에 "십억원, %, %p"처럼 여러 단위를 넣음. 데이터·추출은 그대로, 화면만 바꿈(`PIPELINE_VERSION` 무관)
+4. **최근 숫자**: 50쪽 `crop_recall` 지금 방식 0.398(47/118) → YOLO 0.975(115/118)(PR #58 후, 팀장 PC). 10쪽 크롭 시간은 14.7초(26쪽, 팀원4 PC)로 표기(팀장 PC 38.7초, 원인 확인 전). `cell_accuracy` 0.948, `precision_at_5` 0.955
+5. **다음 할 일**: ① 이 수정 PR 병합 → 프론트 Onpod 재배포(`--build`) ② 시연 영상 ③ 슬라이드 숫자(12장 50쪽 크롭, 15·16·18장) 팀원2 전달 ④ 발표 뒤: `table_parse.py` % 행 단위 규칙 수정(`PIPELINE_VERSION` 올림 보고 대상), Onpod 유료 앱 정리
+6. **팀장 결정 대기**: ① `PIPELINE_VERSION` 0.2.0 → 0.2.1(PR #54 이후 시험 컬렉션만 영향) ② `main.py`의 비교 응답 모델 3개와 `MetricType`을 `schemas.py`로 옮길지 ③ 대체 모델 47개 재추출 여부(Claude 권장: 안 함) ④ `evaluator.py`의 `self_consistency` 미실행 시 1.0 처리(발표 후 권장)
 
 ---
 
@@ -67,12 +67,11 @@
 
 | 시각 | 작업 요청 | 바꾼 파일 | 실행 명령 | 결과 숫자 | 판정 |
 | :---: | :--- | :--- | :--- | :--- | :---: |
+| **12-04 10:50** | 표 셀 단위 화면 보정 (Claude, 팀장 요청) | `figindex/frontend/app/lib/tableUnits.ts` | `npx tsc --noEmit`, 사례 15건 node 시험 | 삼양식품 유안타(`fig-9975c8e909ab`, 행 단위 모두 "%") 매출액·영업이익 → 십억원, 영업이익률 → %, 변화율 열 → %. 행 이름 괄호 단위 우선, 여러 단위 문자열은 셀 옆에 안 붙임, 정상 표(억원·배·원) 그대로. 15/15 통과 | **확인 필요** (프론트 재배포 후 화면) |
 | **11-30 10:30** | Onpod 재배포 준비 (Claude, 팀장 요청) | `figindex/backend/Dockerfile.onpod`(+`.dockerignore`), `scripts/server_to_local.py`, `scripts/test_server_to_local.py`(2건), `figindex/compare/service.py`(`elements_fetcher`), `figindex/backend/app/main.py`(`UPLOAD_ENABLED`, 로컬 모드 비교 조회), `docs/deploy_onpod.md`, `docs/migration/api_changes.md`(10절, `entities` 정정) | Docker 밖 pytest, 배포판과 같은 폴더 구조로 TestClient 시험 | backend 29·compare 4·스크립트 2 통과. 시험: `/health`(local) · 검색 · 상세 · 필터 · 비교 지표 · `/api/compare/company` 200, 업로드·재처리 503. 실제 925건 변환·빌드·배포는 팀장 PC | **확인 필요** (팀장 PC 빌드·배포) |
 | **11-30 09:35** | PR #56 병합 (팀원2 검색 정답셋 20번) | `figindex/data/gt/search/queries.json` | Claude가 출처대응표 2차 CSV와 대조 | 추가 22개 = 두 명 합의 O 22개와 일치. 925건 SHIFT 5 `precision_at_5` 0.922 → 0.955(팀원2 측정) | **PASS** |
 | **11-23 17:50** | 표 숫자 재측정 + 빠진 칸 원인 확인, 채점 이름 맞추기에 가운뎃점 통일 (Claude, 팀장 승인) | `scripts/eval_tables.py`(`norm_label`: ⋅ ・ ∙ → ·), `scripts/test_eval_tables.py`(+1건) | 팀장 PC `eval_tables.py`, Docker 밖 pytest | `gt_table_coverage` 30/30 = 1.000, `cell_accuracy` 741/790 = 0.938(빠진 49칸 모두 '칸 없음', '값 다름' 0). 원인: T24 가운뎃점 문자 차이(8칸, 이번 수정으로 맞음 → 예상 0.948), T30 '지준율'→'기준율'·T18 '발전량'→'발전력'·'링쾨빙'→'링퀴빙'·T16 행 이름 단위 분리(41칸, 원문 확인 결과 정답셋 맞음, AI 오류). 문제 표 4개 모두 대체 모델 `gemini-3.5-flash-lite` 추출분. pytest 12/12 | **확인 필요** (팀장 PC 재측정) |
 | **11-23 14:45** | T16 재연결 + T17 확인: 팀장이 상세 화면에서 `fig-6cdcce96e35f`(수소 p.33)가 정답 <표 3-1>과, `fig-aa836cb4581d`(고용동향 p.12)가 정답 표와 같은 표임을 확인 | `figindex/data/gt/table/links.csv`, 정답셋 작업 시트 '수치표_연결' 17행 | - | 같은 표 30/30. 행 이름 겹침 0.286은 표기 차이로 보임 → `eval_tables.py` 상세 CSV에서 T16 셀이 이름 불일치로 빠지는지 확인. | **확인 필요** (`eval_tables.py`) |
-| **11-23 13:10** | 팀장 PC에서 `check_table_quality.py` 실행 → 수치 정답셋 '요소 없음' 15행 재연결 (Claude, 팀장 승인) | `figindex/data/gt/table/links.csv`, 정답셋 작업 시트 '수치표_연결' F·H·I·J열(G열 링크 수식 유지, 이전 메모는 [이전 메모]로 남김) | `check_table_quality.py` | 행 이름 누락 의심 18개(캡션상 대부분 순위·번호·척도처럼 첫 열이 원래 숫자인 표, 진짜 의심은 TLB IBK p.1·LG화학 상상인 p.2 정도). 재연결 후보 16개 중 12개 점수 1.0, T17 0.915·T18 0.9·T21 0.917 → 15행 '같은 표'로 반영(29/30), T16(행 이름 겹침 0.286)은 '요소 없음' 유지 | **확인 필요** (T16·T17 사람 확인, `eval_tables.py`) |
-
 ---
 
 ## 3. 완료 이력 (Historical Summary)
@@ -176,10 +175,10 @@
 | **목표주가 매칭 수 변화 확인** | 팀장 | 해결(11-23) | 15 → 11, 빠진 4건은 목표주가 값 없는 표, 삼성전자 iM은 올바른 표로 바뀜. 매칭된 11건 모두 화면에 목표주가 값이 나옴 |
 | **SK하이닉스 iM 'Valuation Table' 미매칭** | 팀장 | 원인 확인(11-23) | `fig-6086b1030698`의 table_data에 행 이름 열(BPS, Target PB, 적정주가, 목표주가, 현재주가, 상승여력)이 빠지고 숫자만 남음. 매칭 엔진 문제 아님. 검수 API(`POST /api/review/fig-6086b1030698`, EDIT)로 원문대로 고침 → ReviewLog에 남음. 검수 수정은 payload만 바꾸므로 이 요소의 검색 벡터는 예전 글자 기준 |
 | **행 이름 열이 빠진 표가 더 있는지** | 팀장 | 도구 준비 | `python scripts/check_table_quality.py`(읽기 전용) → 첫 열 값의 75% 이상이 숫자인 표 목록 CSV. 같은 실행에서 수치 정답셋 '요소 없음' 16행의 재연결 후보(같은 문서·페이지 TABLE을 캡션 유사도·정답 행 이름 겹침으로 순위)도 CSV로 냄 → 사람이 확인 후 `links.csv` 반영 → `eval_tables.py` |
-| **섞인 단위 문자열 (`unit: '십억원, %'`)** | 파이프라인 | 열림 | `unit_for`가 % 아닌 행에 '십억원, %'를 돌려줌. 비교 엔진 단위 환산 영향 확인 필요. 11-23: 목표주가 화면은 행 이름 괄호 단위로 우회, 비교 엔진 쪽은 그대로 |
+| **섞인 단위 문자열 (`unit: '십억원, %'`)·행 전체 % 단위** | 파이프라인 | 화면 보정(12-04) | 상세·비교 모달 셀 단위는 `tableUnits.ts`에서 보정(행 이름 괄호 단위 우선, 여러 단위 문자열 안 붙임, 비율 이름 아닌 행의 "%"는 무시, 변화율 열만 %). 데이터는 그대로. 근본 수정은 `table_parse.py`(행의 모든 칸이 %일 때만 행 단위 %) — 추출 변경이라 `PIPELINE_VERSION` 보고 대상, 발표 뒤. 비교 엔진 단위 환산 영향은 아직 확인 안 함 |
 | **정답값 원문 대조** | 정답셋(팀원3) | 열림 | 원문 PDF로 표 2~3개 확인 |
 | **check_state 테스트 2건 실패** | 인프라 | 열림 | `test_check_state_a2.py`의 legacy_allowed_files 2건 (Docker 밖 실행 시) |
-| **Onpod 배포판 실제 배포** | 팀장 | 준비 완료(11-30) | `docs/deploy_onpod.md` 순서대로 팀장 PC에서 변환·빌드·배포. `ADMIN_PASSWORD`를 0000이 아닌 값으로. 배포판은 업로드 불가(조회 전용) |
+| **Onpod 배포판** | 팀장 | 배포 완료(12-03) | 925개 조회 전용. 백엔드 `standard`(2GB, Kiwi 때문에 무료 512MB OOM). 데이터는 이미지 안이라 검수 수정은 재배포하면 사라짐. `ADMIN_PASSWORD`는 `onpod app env set`으로(12-04 다시 설정). 발표 뒤 유료 앱 정리. `docs/deploy_onpod.md`에 실제 방식(Docker Hub 비공개 이미지·`app update`) 반영 필요 |
 | **doc_latency_sec 목표** | 발표 | 정리됨 | ≤ 15초(10쪽)는 Gemini 무료 티어 분당 14회 한도로 불가. 발표에서는 모델(유료·다른 모델) 변경 시 해결되는 발전 방향으로 설명(11-22 팀장) |
 
 ---
@@ -235,4 +234,6 @@
 - **11/25~29**: 팀장 부재. 팀원2 검색어 두 명 판정 완료(PR #56).
 - **11/30(월)**: 팀장 복귀, PR #56 병합, 팀원은 발표 자료로 전환, Onpod 배포 준비(`ryu`).
 - **12/1~3**: 시연 영상, 발표 자료 숫자 확정·느낀 점(수요일), Onpod 배포(가능하면), 리허설.
-- **12/4(금, 가정)**: 발표.
+- **12/2~3**: PR #58(겹침 합치기 좁힘), 50쪽 `crop_recall` 0.975, Onpod 재배포 완료.
+- **12/4**: 표 셀 단위 화면 보정(`ryu`), 프론트 재배포.
+- **12/10**: 제출. **12/24**: 최종 발표.
