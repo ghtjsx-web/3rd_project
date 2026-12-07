@@ -1,0 +1,353 @@
+{
+  "table_valid_rate": 0.9921568627450981,
+  "table_count": 765,
+  "valid_count": 759,
+  "invalid_reasons": {
+    "table_data 없음": 6
+  },
+  "invalid_element_ids": [
+    "fig-437d261937fb",
+    "fig-b354bb4d7d8a",
+    "fig-da6f16dd66ae",
+    "fig-ecd4eaa485d9",
+    "fig-78c08016cfe4",
+    "fig-096c57682e4c"
+  ],
+  "rule_violation_tables": 2,
+  "rule_violation_by_version": {
+    "0.0.0": {
+      "tables": 305,
+      "violating_tables": 0,
+      "violating_cells": 0
+    },
+    "0.1.0": {
+      "tables": 130,
+      "violating_tables": 2,
+      "violating_cells": 109
+    },
+    "0.1.1": {
+      "tables": 54,
+      "violating_tables": 0,
+      "violating_cells": 0
+    },
+    "0.1.3": {
+      "tables": 276,
+      "violating_tables": 0,
+      "violating_cells": 0
+    }
+  },
+  "cell_accuracy": 0.9481012658227848,
+  "gt_table_coverage": 1.0,
+  "cell_accuracy_extracted": 0.9481012658227848,
+  "extracted_tables": 30,
+  "extracted_cells": 790,
+  "extracted_correct": 749,
+  "scored_cells": 790,
+  "correct_cells": 749,
+  "transposed_cells": 0,
+  "rule_violation_cells": 0,
+  "linked_tables": 30,
+  "total_tables": 30,
+  "per_table": [
+    {
+      "table_id": "T01",
+      "element_id": "fig-1df2783f1cd8",
+      "state": "채점",
+      "cells": 15,
+      "correct": 15,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T02",
+      "element_id": "fig-19e874056de3",
+      "state": "채점",
+      "cells": 30,
+      "correct": 30,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T03",
+      "element_id": "fig-e55a5932b2e0",
+      "state": "채점",
+      "cells": 45,
+      "correct": 45,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T04",
+      "element_id": "fig-2b3b175da2c8",
+      "state": "채점",
+      "cells": 49,
+      "correct": 49,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T05",
+      "element_id": "fig-6857b64fd1f0",
+      "state": "채점",
+      "cells": 55,
+      "correct": 55,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T06",
+      "element_id": "fig-a0575dc42bfd",
+      "state": "채점",
+      "cells": 60,
+      "correct": 60,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T07",
+      "element_id": "fig-253f73801106",
+      "state": "채점",
+      "cells": 60,
+      "correct": 60,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T08",
+      "element_id": "fig-dc693c887b40",
+      "state": "채점",
+      "cells": 45,
+      "correct": 45,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T09",
+      "element_id": "fig-d31425266f7d",
+      "state": "채점",
+      "cells": 50,
+      "correct": 50,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T10",
+      "element_id": "fig-fec6f3c4966f",
+      "state": "채점",
+      "cells": 40,
+      "correct": 40,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T11",
+      "element_id": "fig-4714d3c1fbe1",
+      "state": "채점",
+      "cells": 21,
+      "correct": 21,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T12",
+      "element_id": "fig-ae572397f7de",
+      "state": "채점",
+      "cells": 15,
+      "correct": 15,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T13",
+      "element_id": "fig-2ae759a2d276",
+      "state": "채점",
+      "cells": 28,
+      "correct": 28,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T14",
+      "element_id": "fig-aad90dbf359d",
+      "state": "채점",
+      "cells": 30,
+      "correct": 30,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T15",
+      "element_id": "fig-e3be24e9acf4",
+      "state": "채점",
+      "cells": 10,
+      "correct": 10,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T16",
+      "element_id": "fig-6cdcce96e35f",
+      "state": "채점",
+      "cells": 21,
+      "correct": 0,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 0.0
+    },
+    {
+      "table_id": "T17",
+      "element_id": "fig-aa836cb4581d",
+      "state": "채점",
+      "cells": 9,
+      "correct": 9,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T18",
+      "element_id": "fig-ddfc08481791",
+      "state": "채점",
+      "cells": 20,
+      "correct": 12,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 0.6
+    },
+    {
+      "table_id": "T19",
+      "element_id": "fig-58628d759043",
+      "state": "채점",
+      "cells": 18,
+      "correct": 18,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T20",
+      "element_id": "fig-a50999458755",
+      "state": "채점",
+      "cells": 16,
+      "correct": 16,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T21",
+      "element_id": "fig-ff56f4c6c24a",
+      "state": "채점",
+      "cells": 21,
+      "correct": 21,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T22",
+      "element_id": "fig-d3d8836a7ee4",
+      "state": "채점",
+      "cells": 16,
+      "correct": 16,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T23",
+      "element_id": "fig-f995326c5e06",
+      "state": "채점",
+      "cells": 16,
+      "correct": 16,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T24",
+      "element_id": "fig-d7aee1f2a813",
+      "state": "채점",
+      "cells": 12,
+      "correct": 12,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T25",
+      "element_id": "fig-987f204eecd7",
+      "state": "채점",
+      "cells": 18,
+      "correct": 18,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T26",
+      "element_id": "fig-1066a95257f1",
+      "state": "채점",
+      "cells": 16,
+      "correct": 16,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T27",
+      "element_id": "fig-d9c56f73aa19",
+      "state": "채점",
+      "cells": 15,
+      "correct": 15,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T28",
+      "element_id": "fig-abac6919d5c1",
+      "state": "채점",
+      "cells": 15,
+      "correct": 15,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T29",
+      "element_id": "fig-7345f162d269",
+      "state": "채점",
+      "cells": 12,
+      "correct": 12,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 1.0
+    },
+    {
+      "table_id": "T30",
+      "element_id": "fig-256e5ba8a48a",
+      "state": "채점",
+      "cells": 12,
+      "correct": 0,
+      "transposed_cells": 0,
+      "rule_violation_cells": 0,
+      "cell_accuracy": 0.0
+    }
+  ]
+}

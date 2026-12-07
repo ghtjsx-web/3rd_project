@@ -1,9 +1,10 @@
 # [통합 기획·설계서] FigIndex: 금융·산업 리포트 도표·차트 자동 분류·색인 시스템
 
-> **문서 상태**: v0.3.1 (통합본)  
+> **문서 상태**: v0.4 (최신 진행 현황 반영)  
+> **최종 갱신일**: 2026-12-07  
 > **프로젝트 기간**: 3~4주 (팀원 5명)  
 > **프로젝트 주제**: 금융·산업 도메인 특화 비정형 시각 콘텐츠 자동 분류 및 멀티모달 색인 시스템  
-> **기준 문서**: FigIndex PRD v0.3.1 기반 단일 통합
+> **기준 문서**: FigIndex PRD v0.3.1 기반 단일 통합 + 구현·평가·배포 현황(2026-12-07)
 
 ---
 
@@ -436,6 +437,14 @@ class VisualElementSchema(BaseModel):
 
 ## 13. 변경 이력
 
+### v0.3.1 → v0.4 (2026-12-07 최신 구현·평가·배포 현황 추가)
+
+| 항목 번호 | 변경 구분 | 주요 변경 내용 | 변경 사유 |
+| :--- | :--- | :--- | :--- |
+| **1** | 최신 진행 현황 절 신설 | **14장(최신 구현·평가·배포 진행 현황)** 추가. 925건 색인 규모, 정량 평가 결과(`crop_recall` 0.975, `cell_accuracy` 0.948, `precision_at_5` 0.955, 검색 지연 0.204초), Onpod 배포 현황, 초기 설계 대비 변경 사항 및 남은 과제 정리. | 초기 기획·설계서(v0.3.1)와 실제 구현·배포 완료 상태(PR #59 기준) 간 동기화 |
+
+---
+
 ### v0.3 → v0.3.1 (검토 의견 반영 및 정밀화)
 
 | 항목 번호 | 변경 구분 | 주요 변경 내용 | 변경 사유 |
@@ -470,3 +479,60 @@ class VisualElementSchema(BaseModel):
 | **D-5** | 저작권 리스크 추가 | 실패 예방 표에 리포트 지식재산권 이슈 대응책(비상업적 연구 한정, 출처 표기, 외부 배포 금지) 추가. | 프로젝트 법적 리스크 사전 차단 |
 | **E-1** | DoD 체크박스 리셋 | 8장 Definition of Done 항목 체크박스 `[x]` 5개를 모두 미완료 상태인 `[ ]`로 변경. | 실제 개발 전 출시 판정 기준 원점 복원 |
 | **E-2** | 오탈자 교정 | "제무제표" → "재무제표" 수정 등 맞춤법 교정. | 문서 가독성 및 완성도 향상 |
+
+---
+
+## 14. 최신 구현·평가·배포 진행 현황 (2026-12-07 기준)
+
+> **기준 시점**: 2026-12-07 (`main` 브랜치 PR #59 `8815fa4` 반영 완료, `PROJECT_STATUS_FOR_AI.md` 기준)  
+> **현재 단계**: 최종 발표 및 제출 준비 (제출일: 2026-12-10 / 발표일: 2026-12-24)
+
+### 14.1 정량적 목표 대비 달성 현황
+
+| 평가 항목 | 초기 MVP 목표 | 최신 측정 결과 | 판정 | 비고 |
+| :--- | :--- | :--- | :---: | :--- |
+| **색인 데이터 규모** | 리포트 50~100건 / 도표 300~500건 | 원문 PDF **141건** (136개 고유 문서 색인) / 도표 **925건** (`figindex_elements_v2`) | **초과 달성** | 승인 895건, 검수대기 13건, 반려 17건 |
+| **도표 크롭 재현율 (`crop_recall`)** | 85% 이상 | **97.5%** (115/118, 50쪽 탐지 정답셋) | **달성** | 기존 규칙 방식 39.8% → DocLayout-YOLO + 겹침 병합 개선(PR #58) |
+| **10페이지 크롭 처리 속도** | 15초 이내 | **14.7초** (26쪽 기준 측정) | **달성** | 단, 전체 PDF End-to-End 색인은 Gemini 무료 티어(분당 14회) 한도로 제한됨 |
+| **표 수치 추출 정확도 (`cell_accuracy`)** | 주요 수치 일치율 95% 수준 / 표 유효율 90% 이상 | `cell_accuracy` **94.8%** / `gt_table_coverage` **100.0%** (30/30) / `table_valid_rate` **99.8%** (488/489) | **달성** | 표 30개·790셀 정답셋 기준 (가운뎃점 문자 통일 반영) |
+| **검색 정확도 (`precision_at_5`)** | 0.75 이상 | **0.955** (검색어 20개 정답셋, PR #56 반영) | **초과 달성** | 표 열·행 이름 색인(A안) + 기업·지표 재정렬(`RERANK_SHIFT=5`, B안) 결합 |
+| **사용자 검색 응답 속도 (`search_latency_sec`)** | 1.0초 이내 | **0.204초** | **초과 달성** | Qdrant 하이브리드 검색(Dense + Kiwi BM25 IDF) |
+
+### 14.2 주요 구현 완료 내역
+
+1. **AI 비전·크롭 파이프라인 고도화 (`PIPELINE_VERSION` 0.2.0)**
+   - **DocLayout-YOLO 크롭 연결**: `CROP_METHOD=yolo`(실패 시 규칙 방식 폴백) 확정, 캡션·각주 병합 및 동일 위치(IoU ≥ 0.7) 중복 박스 병합 최적화(PR #58).
+   - **메타데이터 및 전처리**: 파일명 우선 파싱(`parse_rpt_filename`) + 표지 텍스트 기반 메타데이터 추출, 목차 페이지 자동 필터링(`pdf_text.is_toc_page`), 논문식 `Fig. N.` 캡션 인식, 표 수치 파싱·정규화(`pipeline/table_parse.py`).
+   - **PDF 묶음 업로드 및 비동기 워커**: `POST /api/batches`(SHA-256 `doc_hash` 중복 판정)와 별도 `pipeline/worker.py` 워커·SQLite 업로드 DB(`shared/upload_db.py`) 연동 및 실패 건 재시도(`POST /api/documents/{doc_id}/retry`) 구현.
+2. **하이브리드 검색 및 재정렬 고도화**
+   - **색인 텍스트 단일화 (`shared/index_text.py`)**: 기존 캡션·요약·해시태그 외에 표의 열·행 이름(최대 40개)을 색인 텍스트에 포함하여 재무 지표 검색 성능 향상.
+   - **결정론적 Sparse·Point ID 및 재정렬**: Kiwi 형태소 + BM25(IDF 활성화) + Dense(1536차원) 하이브리드 검색, 금융 엔티티 사전 65개(종목 50, 기관 9, 제품 6) 구축, 기업·지표 조건부 재정렬(`backend/app/search_rerank.py`) 적용.
+3. **종목·지표 비교 엔진 및 화면 보정**
+   - **동일 종목 비교 엔진**: 10개 종목 그룹(30개 문서) 구성, 69건 매칭(목표주가·연간 추정·분기 실적). `/compare` 화면에서 '목표주가(표 단위)' 및 재무 지표 비교, 원본 표 나란히 보기(Side-by-Side), 원문 PDF 점프 지원.
+   - **표 셀 단위 표시 보정 (12-04, PR #59)**: `frontend/app/lib/tableUnits.ts`에서 행 전체 `%` 오표기 및 복합 단위 문자열(`십억원, %, %p` 등)의 화면 표시 오류 보정 완료.
+4. **관리자 검수(HITL) 워크플로우**
+   - 검수 탭 단축키(`A`: 승인, `R`: 반려) 지원, 실제 변경 여부 정밀 비교(`backend/app/review_compare.py`), 모든 검수 이력의 `ReviewLog` 감사 로그 기록.
+
+### 14.3 클라우드 배포 현황 (Onpod, 2026-12-03 완료)
+
+| 서비스 | 배포 URL | 운영 방식 및 특이사항 |
+| :--- | :--- | :--- |
+| **프론트엔드** | `https://figindex-frontend.onpod.ai` | `frontend/Dockerfile` 기반 빌드·배포 |
+| **백엔드 API** | `https://figindex-api.onpod.ai` | `backend/Dockerfile.onpod` (`standard` 2GB, Docker Hub 비공개 이미지) |
+| **데이터 구성** | `figindex_elements_v2` **925건** 내장 | `QDRANT_MODE=local` 조회 전용 배포판 (`UPLOAD_ENABLED=false`, 업로드 API는 503 안내; 업로드는 로컬 환경에서 시연) |
+
+### 14.4 초기 설계(v0.3.1) 대비 주요 변경 사항
+
+- **표준 스키마 단일화**: `figindex/shared/schemas.py`와 `docs/glossary.md`를 단일 기준(SSOT)으로 확정하며 일부 필드명 정비 (`title_or_caption` → `caption`, `structured_data` → `table_data`, `bbox` 좌표계 `[x0, y0, x1, y1]` 좌상단 원점 정규화, 종목명 키 `extra_metadata.target` 표준화).
+- **비동기 업로드 아키텍처**: 초기 FastAPI `BackgroundTasks` 대신 독립 컨테이너 워커(`pipeline/worker.py`) + SQLite 상태 관리로 분리하여 대량 PDF 처리 안정성 강화.
+- **비교 기능 확장**: 초기 MVP 범위였던 단순 Side-by-Side 카드 비교에서 나아가, 종목·지표 자동 매칭 엔진(`figindex/compare/`, `/api/compare/company`)까지 구현.
+
+### 14.5 남은 작업 및 발표 후 고도화 과제
+
+- **제출·발표 전 (~2026-12-10 / 12-24)**:
+  1. PR #59(표 셀 단위 화면 보정) 반영된 프론트엔드 Onpod 재배포 (`onpod app update figindex-frontend --build .`)
+  2. 최종 시연 영상 제작 및 발표 슬라이드 최신 지표(50쪽 `crop_recall` 97.5%, `cell_accuracy` 94.8%, `precision_at_5` 0.955 등) 반영
+- **발표 후 고도화 과제**:
+  1. `pipeline/table_parse.py`의 `%` 행 단위 판정 규칙 근본 수정 (`PIPELINE_VERSION` 상향 대상)
+  2. `backend/app/main.py`의 비교 응답 모델 3종 및 `MetricType`을 `shared/schemas.py`로 이전 (`check_state` A6 경고 해소)
+  3. `evaluator.py`의 `self_consistency` 미실행 시 기본 점수 처리 로직 개선 및 Onpod 유료 앱 정리
