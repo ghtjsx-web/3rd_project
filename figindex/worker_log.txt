@@ -1,0 +1,2372 @@
+﻿figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 컬렉션 figindex_test_upload 새로 만듦 (figindex_elements_v2와 같은 설정)
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | [worker] 처리 시작 RPT_20261105_KB금융_미확인.pdf (doc_id=e99ace11-d936-458d-ab6c-e035b231f758)
+figindex-worker  |   -> Extracted Metadata: 유형=REPORT, 대상=KB금융, 출처=None, 발행일=2026-11-05, 종목=None
+figindex-worker  | [worker] 완료 RPT_20261105_KB금융_미확인.pdf: 도표 0개, 3.4초
+figindex-worker  | [worker] 처리 시작 RPT_20261105_우리금융지주_미확인.pdf (doc_id=04443726-c742-4784-afc6-3b041ad3310a)
+figindex-worker  |   -> Extracted Metadata: 유형=REPORT, 대상=우리금융지주, 출처=None, 발행일=2026-11-05, 종목=None
+figindex-worker  | [worker] 완료 RPT_20261105_우리금융지주_미확인.pdf: 도표 0개, 2.6초
+figindex-worker  | [worker] 처리 시작 논문_20260825_드론자력탐사오차보정_Geophysics.pdf (doc_id=7ed4881b-5cf1-436a-a6f8-85cb824707ee)
+figindex-worker  |   -> Extracted Metadata: 유형=PAPER, 대상=드론자력탐사오차보정, 출처=Geophysics, 발행일=2026-08-25, 종목=None
+figindex-worker  | [worker] 완료 논문_20260825_드론자력탐사오차보정_Geophysics.pdf: 도표 0개, 4.7초
+figindex-worker  | [worker] 처리 시작 보고서20261111휴머노이드로봇RD투자전략개방형_한국과학기술기획평가원.pdf (doc_id=f5aa9cbd-d018-447c-933f-8f8a59607a07)
+figindex-worker  |   -> Extracted Metadata: 유형=PUBLIC_REPORT, 대상=휴머노이드로봇RD투자전략개방형, 출처=한국과학기술기획평가원, 발행일=2026-11-11, 종목=None
+figindex-worker  |     [P.13] Cropped TABLE: /static/crops/fig-9e1664480477_p13.png
+figindex-worker  |   [RateLimit/Backoff] Model 'gemini-3.8-flash' (503 Demand). Retrying in 3.8s (Attempt 1/2)...
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 〈표 1〉 휴머노이드 AI를 위해 엔비디아가 제시한 분산컴퓨팅  | Conf: 85.9% (APPROVED)
+figindex-worker  |     [P.14] Cropped TABLE: /static/crops/fig-f01063b6ca15_p14.png
+figindex-worker  |   [RateLimit/Backoff] Model 'gemini-3.8-flash' (503 Demand). Retrying in 3.7s (Attempt 1/2)...
+figindex-worker  |   [Model Switch] Model 'gemini-3.8-flash' issue (503 Demand). Switching to next model...
+figindex-worker  |   [Active Model] Promoted responsive model 'gemini-3.5-flash-lite' for faster throughput.
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 글로벌 휴머노이드 시장규모 및 전망 (미국, 중국, 한국) | Conf: 94.2% (APPROVED)
+figindex-worker  |     [P.15] Cropped TABLE: /static/crops/fig-dc8d0752f174_p15.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 표 2 주요국 휴머노이드·피지컬 AI 정책 비교 | Conf: 85.9% (APPROVED)
+figindex-worker  |     [P.18] Cropped TABLE: /static/crops/fig-61f03ff6bc1c_p18.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 〈표 3〉 일본 「AI 로보틱스 전략」의 주요 목표 및 2040 | Conf: 85.9% (APPROVED)
+figindex-worker  |     [P.21] Cropped TABLE: /static/crops/fig-395020fe6eca_p21.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: <표 4> 국내 휴머노이드·피지컬 AI 관련 주요 정책 | Conf: 84.5% (APPROVED)
+figindex-worker  |     [P.22] Cropped TABLE: /static/crops/fig-4a922c65ccb5_p22.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 〈표 5〉 주요국 휴머노이드 분야 대표 정부R&D 투자 내용 | Conf: 85.9% (APPROVED)
+figindex-worker  |     [P.23] Cropped TABLE: /static/crops/fig-6971a91a3c18_p23.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 〈표 6〉 휴머노이드 분야 정부R&D 주요 사업 | Conf: 79.9% (PENDING_REVIEW)
+figindex-worker  |     [P.24] Cropped TABLE: /static/crops/fig-46bf12d432c0_p24.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: <표 7> 휴머노이드 분야 정부R&D 주요 과제 - 과학기술정보 | Conf: 79.9% (PENDING_REVIEW)
+figindex-worker  |     [P.24] Cropped TABLE: /static/crops/fig-d9a25943207a_p24.png
+figindex-worker  |   [RateLimit/Backoff] Model 'gemini-3.5-flash-lite' (503 Demand). Retrying in 4.2s (Attempt 1/2)...
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 〈표 8〉 휴머노이드 분야 정부R&D 주요 과제 - 산업통상부 | Conf: 79.9% (PENDING_REVIEW)
+figindex-worker  |     [P.24] Cropped TABLE: /static/crops/fig-0f3fc6dbe7a5_p24.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: <표 9> 휴머노이드 분야 정부R&D 주요 과제 - 보건복지부 | Conf: 85.9% (APPROVED)
+figindex-worker  | [worker] 완료 보고서20261111휴머노이드로봇RD투자전략개방형_한국과학기술기획평가원.pdf: 도표 10개, 313.7초
+figindex-worker  | [worker] 처리 시작 보도자료_20260702_OECD한국경제보고서_재정경제부.pdf (doc_id=4b178123-afa0-45bf-8907-61c4e825e0ab)
+figindex-worker  |   -> Extracted Metadata: 유형=PUBLIC_REPORT, 대상=OECD한국경제보고서, 출처=재정경제부, 발행일=2026-07-02, 종목=None
+figindex-worker  | [worker] 완료 보도자료_20260702_OECD한국경제보고서_재정경제부.pdf: 도표 0개, 8.2초
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1116, in mkdir
+figindex-worker  |     os.mkdir(self, mode)
+figindex-worker  | FileExistsError: [Errno 17] File exists: '/data'
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |   File "/app/worker.py", line 113, in main
+figindex-worker  |   File "/app/worker.py", line 48, in run_once
+figindex-worker  |   File "/app/worker.py", line 114, in <lambda>
+figindex-worker  |   File "/app/shared/upload_db.py", line 97, in claim_next_document
+figindex-worker  |   File "/app/shared/upload_db.py", line 74, in connect
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1125, in mkdir
+figindex-worker  |     if not exist_ok or not self.is_dir():
+figindex-worker  |                            ^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1250, in is_dir
+figindex-worker  |     return S_ISDIR(self.stat().st_mode)
+figindex-worker  |                    ^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1013, in stat
+figindex-worker  |     return os.stat(self, follow_symlinks=follow_symlinks)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  | OSError: [Errno 5] Input/output error: '/data'
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | 
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1116, in mkdir
+figindex-worker  |     os.mkdir(self, mode)
+figindex-worker  | FileExistsError: [Errno 17] File exists: '/data'
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |   File "/app/worker.py", line 113, in main
+figindex-worker  |   File "/app/worker.py", line 48, in run_once
+figindex-worker  |   File "/app/worker.py", line 114, in <lambda>
+figindex-worker  |   File "/app/shared/upload_db.py", line 97, in claim_next_document
+figindex-worker  |   File "/app/shared/upload_db.py", line 74, in connect
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1125, in mkdir
+figindex-worker  |     if not exist_ok or not self.is_dir():
+figindex-worker  |                            ^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1250, in is_dir
+figindex-worker  |     return S_ISDIR(self.stat().st_mode)
+figindex-worker  |                    ^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1013, in stat
+figindex-worker  |     return os.stat(self, follow_symlinks=follow_symlinks)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  | OSError: [Errno 5] Input/output error: '/data'
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | 
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | ^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | [worker] 처리 시작 dbf62cee0c2b674cebb7001b35d227c2.pdf (doc_id=5db70287-cbe9-4d29-9b08-d06418ea384e)
+figindex-worker  | [Warn] 표지와 파일명에서 종목을 찾지 못했습니다 (doc_name='dbf62cee0c2b674cebb7001b35d227c2.pdf')
+figindex-worker  | [Warn] 표지와 파일명에서 종목을 찾지 못했습니다 (doc_name='dbf62cee0c2b674cebb7001b35d227c2.pdf')
+figindex-worker  |   -> Extracted Metadata: 유형=REPORT, 대상=None, 출처=None, 발행일=None, 종목=None
+figindex-worker  |     [P.1] Cropped TABLE: /static/crops/fig-b02eed138a07_p1.png
+figindex-worker  |   [RateLimit/Backoff] Model 'gemini-3.8-flash' (503 Demand). Retrying in 3.6s (Attempt 1/2)...
+figindex-worker  |   [Model Switch] Model 'gemini-3.8-flash' issue (503 Demand). Switching to next model...
+figindex-worker  |   [Active Model] Promoted responsive model 'gemini-3.5-flash-lite' for faster throughput.
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 투자의견 및 목표주가 요약 | Conf: 79.1% (PENDING_REVIEW)
+figindex-worker  |     [P.1] Cropped TABLE: /static/crops/fig-84ccee53c553_p1.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: Stock Indicator | Conf: 77.8% (PENDING_REVIEW)
+figindex-worker  |     [P.1] Cropped TABLE: /static/crops/fig-dda6288b15f8_p1.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: Stock Indicator | Conf: 69.0% (PENDING_REVIEW)
+figindex-worker  |     [P.1] Cropped TABLE: /static/crops/fig-d84d5498e733_p1.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 주가수익률(%) | Conf: 96.6% (APPROVED)
+figindex-worker  |     [P.1] Cropped TABLE: /static/crops/fig-5a47c8a7ae0c_p1.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 연도별 주요 재무 지표 및 실적 추정치 | Conf: 99.5% (APPROVED)
+figindex-worker  |     [P.1] Cropped CHART: /static/crops/fig-615a697a3351_p1.png
+figindex-worker  |     [AI Analyzed] Type: CHART | Title: DB손해보험 주가 추이 (2025/11/19~2026/11/19 | Conf: 98.6% (APPROVED)
+figindex-worker  |     [P.2] Cropped TABLE: /static/crops/fig-d13747d3edd2_p2.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: K-IFRS 별도 요약 재무제표 | Conf: 87.1% (APPROVED)
+figindex-worker  |     [P.2] Cropped TABLE: /static/crops/fig-a3673e0028d5_p2.png
+figindex-worker  |   [RateLimit/Backoff] Model 'gemini-3.5-flash-lite' (503 Demand). Retrying in 3.5s (Attempt 1/2)...
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 보험사 연도별 실적 추정치 및 손익 구조 (2025~2028E) | Conf: 89.1% (APPROVED)
+figindex-worker  |     [P.2] Cropped TABLE: /static/crops/fig-04176b8df32a_p2.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 연도별 재무상태표 추정치 (2025~2028E) | Conf: 88.7% (APPROVED)
+figindex-worker  |     [P.2] Cropped TABLE: /static/crops/fig-53b7e03929bc_p2.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 신계약 수익성, CSM 관련 지표, 투자이익 관련 지표, 손익구 | Conf: 88.2% (APPROVED)
+figindex-worker  |     [P.2] Cropped TABLE: /static/crops/fig-5c7dd1a1f21f_p2.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: 성장성지표, 주당지표 및 Valuation 지표 추이 (2025 | Conf: 87.8% (APPROVED)
+figindex-worker  |     [P.3] Cropped CHART: /static/crops/fig-1ecee7022b89_p3.png
+figindex-worker  |     [AI Analyzed] Type: CHART | Title: 주가 및 목표주가 추이 | Conf: 96.8% (APPROVED)
+figindex-worker  |     [P.3] Cropped TABLE: /static/crops/fig-3e77cc9c848e_p3.png
+figindex-worker  |     [AI Analyzed] Type: TABLE | Title: Compliance notice 및 투자비율등급공시 | Conf: 91.7% (APPROVED)
+figindex-worker  | [worker] 완료 dbf62cee0c2b674cebb7001b35d227c2.pdf: 도표 13개, 165.1초
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1116, in mkdir
+figindex-worker  |     os.mkdir(self, mode)
+figindex-worker  | FileExistsError: [Errno 17] File exists: '/data'
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |   File "/app/worker.py", line 113, in main
+figindex-worker  |   File "/app/worker.py", line 48, in run_once
+figindex-worker  |   File "/app/worker.py", line 114, in <lambda>
+figindex-worker  |   File "/app/shared/upload_db.py", line 97, in claim_next_document
+figindex-worker  |   File "/app/shared/upload_db.py", line 74, in connect
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1125, in mkdir
+figindex-worker  |     if not exist_ok or not self.is_dir():
+figindex-worker  |                            ^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1250, in is_dir
+figindex-worker  |     return S_ISDIR(self.stat().st_mode)
+figindex-worker  |                    ^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1013, in stat
+figindex-worker  |     return os.stat(self, follow_symlinks=follow_symlinks)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  | OSError: [Errno 5] Input/output error: '/data'
+figindex-worker  | Exception ignored in atexit callback: <function dump_compile_times at 0x738094d9a7a0>
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 967, in dump_compile_times
+figindex-worker  |     log.info(compile_times(repr="str", aggregate=True))
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 953, in compile_times
+figindex-worker  |     out += tabulate(rows, headers=("Function", "Runtimes (s)"))
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 252, in tabulate
+figindex-worker  |     import tabulate
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1138, in _find_and_load_unlocked
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1078, in _find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1507, in find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1479, in _get_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1619, in find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1662, in _fill_cache
+figindex-worker  | OSError: [Errno 5] Input/output error: '/app'
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  | ^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1116, in mkdir
+figindex-worker  |     os.mkdir(self, mode)
+figindex-worker  | FileExistsError: [Errno 17] File exists: '/data'
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |   File "/app/worker.py", line 113, in main
+figindex-worker  |   File "/app/worker.py", line 48, in run_once
+figindex-worker  |   File "/app/worker.py", line 114, in <lambda>
+figindex-worker  |   File "/app/shared/upload_db.py", line 97, in claim_next_document
+figindex-worker  |   File "/app/shared/upload_db.py", line 74, in connect
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1125, in mkdir
+figindex-worker  |     if not exist_ok or not self.is_dir():
+figindex-worker  |                            ^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1250, in is_dir
+figindex-worker  |     return S_ISDIR(self.stat().st_mode)
+figindex-worker  |                    ^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/pathlib.py", line 1013, in stat
+figindex-worker  |     return os.stat(self, follow_symlinks=follow_symlinks)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  | OSError: [Errno 5] Input/output error: '/data'
+figindex-worker  | Exception ignored in atexit callback: <function dump_compile_times at 0x7f93476aa7a0>
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 967, in dump_compile_times
+figindex-worker  |     log.info(compile_times(repr="str", aggregate=True))
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 953, in compile_times
+figindex-worker  |     out += tabulate(rows, headers=("Function", "Runtimes (s)"))
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/utils.py", line 252, in tabulate
+figindex-worker  |     import tabulate
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1138, in _find_and_load_unlocked
+figindex-worker  |   File "<frozen importlib._bootstrap>", line 1078, in _find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1507, in find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1479, in _get_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1619, in find_spec
+figindex-worker  |   File "<frozen importlib._bootstrap_external>", line 1662, in _fill_cache
+figindex-worker  | OSError: [Errno 5] Input/output error: '/app'
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+figindex-worker  | /usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:295: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+figindex-worker  |   show_warning(
+figindex-worker  |     yield
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+figindex-worker  |     resp = self._pool.handle_request(req)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+figindex-worker  |     raise exc from None
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+figindex-worker  |     response = connection.handle_request(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+figindex-worker  |     raise exc
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+figindex-worker  |     stream = self._connect(request)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+figindex-worker  |     stream = self._network_backend.connect_tcp(**kwargs)
+figindex-worker  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+figindex-worker  |     with map_exceptions(exc_map):
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+figindex-worker  |     raise to_exc(exc) from exc
+figindex-worker  | httpcore.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | The above exception was the direct cause of the following exception:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 138, in send_inner
+figindex-worker  |     response = self._client.send(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+figindex-worker  |     response = self._send_handling_auth(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+figindex-worker  |     response = self._send_handling_redirects(
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+figindex-worker  |     response = self._send_single_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+figindex-worker  |     response = transport.handle_request(request)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+figindex-worker  |     with map_httpcore_exceptions():
+figindex-worker  |   File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+figindex-worker  |     self.gen.throw(typ, value, traceback)
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+figindex-worker  |     raise mapped_exc(message) from exc
+figindex-worker  | httpx.ConnectError: [Errno 111] Connection refused
+figindex-worker  | 
+figindex-worker  | During handling of the above exception, another exception occurred:
+figindex-worker  | 
+figindex-worker  | Traceback (most recent call last):
+figindex-worker  |   File "/app/worker.py", line 124, in <module>
+figindex-worker  |     main()
+figindex-worker  |   File "/app/worker.py", line 107, in main
+figindex-worker  |     ensure_collection(orchestrator.qdrant_client, orchestrator.collection_name)
+figindex-worker  |   File "/app/worker.py", line 92, in ensure_collection
+figindex-worker  |     existing = {c.name for c in client.get_collections().collections}
+figindex-worker  |                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_client.py", line 1580, in get_collections
+figindex-worker  |     return self._client.get_collections(**kwargs)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py", line 1913, in get_collections
+figindex-worker  |     self.http.collections_api.get_collections().result
+figindex-worker  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 527, in get_collections
+figindex-worker  |     return self._build_for_get_collections()
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api/collections_api.py", line 232, in _build_for_get_collections
+figindex-worker  |     return self.api_client.request(
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 113, in request
+figindex-worker  |     return self.send(request, type_)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 116, in send
+figindex-worker  |     response = self.middleware(request, self.send_inner)
+figindex-worker  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 153, in new_middleware
+figindex-worker  |     return middleware(request, inner_send)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/context_headers.py", line 39, in rest_headers_middleware
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 151, in inner_send
+figindex-worker  |     return current_middleware(request, call_next)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 240, in __call__
+figindex-worker  |     return call_next(request)
+figindex-worker  |            ^^^^^^^^^^^^^^^^^^
+figindex-worker  |   File "/usr/local/lib/python3.11/site-packages/qdrant_client/http/api_client.py", line 140, in send_inner
+figindex-worker  |     raise ResponseHandlingException(e)
+figindex-worker  | qdrant_client.http.exceptions.ResponseHandlingException: [Errno 111] Connection refused
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
+figindex-worker  | /usr/local/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+figindex-worker  |   warnings.warn(
+figindex-worker  | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+figindex-worker  | [worker] 시작: 컬렉션 figindex_test_upload, 크롭 yolo, 되돌린 PROCESSING 0건, 5초마다 확인
